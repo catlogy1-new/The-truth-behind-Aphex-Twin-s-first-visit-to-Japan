@@ -49,7 +49,7 @@ he schedule for Aphex Twin's first-ever Japan tour—which had been lost to musi
 
 ### 1.Support Act
 
-- DJ: [Grant](https://en.wikipedia.org/wiki/Jono_Grant_(DJ) )  
+- DJ: Grant 
 - Opening Live Act: [Cylob](https://en.wikipedia.org/wiki/Cylob)
 
 ### 2.Booking Agents
