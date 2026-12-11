@@ -118,7 +118,7 @@ Aphex Twin fan sites and setlist sites have also made changes based on my contri
 
 - Until now, the Tokyo show has generally been regarded as the main event; however, according to magazine editor [Yoshiaki Yoshinaga](https://vagabondedlife.tumblr.com/post/57182599014/yoshiaki-yoshinaga-on-nekojiru-may-10-1998), many audience members at the Tokyo show remained seated on the dance floor throughout the performance, and it has been reported that Aphex Twin left the stage after about an hour.<br><br>In contrast, there are multiple accounts stating that the [Osaka show](https://dev.to/nekogaku/january-30-1997-osaka-bayside-jenny-review-of-aphex-twins-first-live-performance-in-japan-1dd9) - which had more than double the capacity of the Tokyo show - drew a crowd of about 2,000 enthusiastic fans, and Richard D. James has described the 1997 Osaka performance as **"the second-best live show of my life."**   
 
-- This documentation relies exclusively on verifiable primary materials. No secondary recollections or unconfirmed bootlegs.
+- This document is based solely on verifiable primary sources and accounts by music writers.
 
  - Note that I have written a similar post on the Japanese free blogging service [note](https://note.com/catlogy1/n/nd4edc6819541), but since I have uncovered more compelling primary sources, I have written this article as a revised and updated version.
 
