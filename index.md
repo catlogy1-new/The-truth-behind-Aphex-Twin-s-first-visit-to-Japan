@@ -103,7 +103,10 @@ He visited Japan to perform as one of the support acts (opening DJs) for [LFO](h
 
 - *[Sony Music's Official “WARP NIGHT” Website](https://www.sonymusic.co.jp/Music/Info/SonyTechno/feature/9710/6-frame.html)*
 
-### 3. November 19, 1996 (Saturday)  
+### 3. November 19, 1996 (Saturday) 
+⚠️ The official video lists the date as Saturday, November 19, 1996, but November 19, 1996, was actually a Tuesday.
+Therefore, it appears that either the day of the week or the date was listed incorrectly.
+
 He came to Japan to perform as one of the DJs at an event called “Megadog” held at Shinjuku Liquidroom.<br> An official video of the event has been released, so details such as the date, time, and venue can be verified.<br> Since Aphex Twin was not yet well-known at the time, [Eat Static](https://w.wiki/N5WF) appears to have been billed as the headliner.  
 
 - *[Megadog in Tokyo with Eat Static, Banco de Gaia and The Aphex Twin](https://www.youtube.com/watch?v=PvgY_Drvy8E)*
